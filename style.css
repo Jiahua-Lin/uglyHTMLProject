@@ -1,0 +1,68 @@
+h1 {
+    color: rgb(230, 221, 44);
+    background-color: rgb(69, 147, 199);
+    text-align: center;
+    font-size: 30px;
+    padding-top: 10px;
+    padding-bottom: 10px;
+}
+
+#starters_image_div {
+    width: 30%;
+    margin-left: 35%;
+    padding: 8px;
+    border: 5px solid rgb(25, 82, 140);
+}
+
+#starters_image_div img {
+    width: 100%;
+    display: block;
+}
+
+#bulbasaur_container {
+    background-color: rgb(139, 209, 64);
+    border: 3px solid rgb(255, 255, 255);
+    border-radius: 15px;
+    padding-top: 5px;
+    padding-bottom: 5px;
+    padding-left: 6px;
+}
+
+#charmander_container {
+    background-color: rgb(204, 102, 43);
+    border: 3px solid rgb(255, 255, 255);
+    border-radius: 15px;
+    padding-top: 5px;
+    padding-bottom: 5px;
+    padding-left: 6px;
+}
+
+#squirtle_container {
+    background-color: rgb(53, 147, 181);
+    border: 3px solid rgb(255, 255, 255);
+    border-radius: 15px;
+    padding-top: 5px;
+    padding-bottom: 5px;
+    padding-left: 6px;
+}
+
+.pokemon_images {
+    width: 10%;
+    margin-left: 45%;
+}
+
+.list, .pokemon_description {
+    color: white;
+    font-weight: bold;
+}
+
+.pokemon_names {
+    color: white;
+    font-weight: bold;
+    font-size: 22px;
+}
+
+body {
+    font-family: 'Courier New', Courier, monospace;
+    background-color: black;
+}
